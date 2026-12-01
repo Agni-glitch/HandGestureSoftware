@@ -1,6 +1,6 @@
 # Runtime dependencies. Versions are exact, with markers where the correct
 # release depends on the Python version or the OS.
-mediapipe==1.2.0
+mediapipe==1.2.3
 pynput==1.8.2
 PySide6-Essentials==6.12.0
 psutil==7.2.2
