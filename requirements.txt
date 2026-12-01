@@ -17,4 +17,4 @@ opencv-contrib-python==4.10.0.84; sys_platform == "darwin"
 
 # Windows system volume (macOS and Linux use osascript and pactl).
 pycaw==20260927; sys_platform == "win32"
-comtypes==1.4.17; sys_platform == "win32"
+comtypes==1.5.0; sys_platform == "win32"
